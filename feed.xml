@@ -5,7 +5,7 @@
     <link>https://youngfish42.github.io/law_query/</link>
     <description>AI、数智化、大模型等相关法规的最新更新订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:12:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:12:00 +0800</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://youngfish42.github.io/law_query/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -14,6 +14,14 @@
       <description>分类：立法资料；公布日期：2026.11.26；制定机关：国家数据局；效力位阶：部门规范性文件</description>
       <guid isPermaLink="true">https://www.pkulaw.com/protocol/6476ca42e079693a822cd76035463527bdfb.html?keyword=%E6%99%BA%E8%83%BD&amp;way=listView</guid>
       <category>立法资料</category>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>徐州市江河智能传感技术研究院拟任负责人任职前公示</title>
+      <link>https://www.pkulaw.com/lar/d7c14ff227c20bb0f31891d432eaa933bdfb.html</link>
+      <description>分类：地方法规；公布日期：2026.11.26；制定机关：徐州市科学技术局；效力位阶：地方工作文件；时效性：现行有效</description>
+      <guid isPermaLink="true">https://www.pkulaw.com/lar/d7c14ff227c20bb0f31891d432eaa933bdfb.html</guid>
+      <category>地方法规</category>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
     </item>
     <item>
@@ -799,14 +807,6 @@
       <guid isPermaLink="true">https://www.pkulaw.com/chl/52c4e545c6e1a4d5bdfb.html</guid>
       <category>中央法规</category>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0800</pubDate>
-    </item>
-    <item>
-      <title>全国数据标准化技术委员会关于发布《城市全域数字化转型标准体系研究报告》及《城市全域数字化转型城市感知体系建设导则》等12项技术文件的通知</title>
-      <link>https://www.pkulaw.com/chl/1ee249f491c5efb4bdfb.html?keyword=%E6%95%B0%E5%AD%97%E5%8C%96&amp;way=listView</link>
-      <description>分类：中央法规；公布日期：2026.10.23；制定机关：全国数据标准化技术委员会；效力位阶：部门规章；部门工作文件；时效性：现行有效</description>
-      <guid isPermaLink="true">https://www.pkulaw.com/chl/1ee249f491c5efb4bdfb.html?keyword=%E6%95%B0%E5%AD%97%E5%8C%96&amp;way=listView</guid>
-      <category>中央法规</category>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0800</pubDate>
     </item>
   </channel>
 </rss>
